@@ -1,1 +1,0 @@
-https://github.com/rueian/godemand/blob/03e1ba2686f56a104d58924d47822cd6ebc75b84/go.mod#L10
